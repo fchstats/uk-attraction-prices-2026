@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the details below."
+type: dataset
+title: "UK Attraction Prices 2026: Published Summary Data for 126 Attractions Across 19 Destinations"
+version: 1.0.0
+date-released: 2026-07-25
+doi: 10.5281/zenodo.21544321
+url: "https://findcheaphotels.co.uk/have-uk-attractions-got-more-expensive-in-2026/"
+authors:
+  - family-names: "Mahmood"
+    given-names: "Hasnaat"
+    affiliation: "Find Cheap Hotels"
+abstract: >-
+  Published summary data supporting a comparison of prices at 126 UK visitor
+  attractions across 19 destinations. Baseline prices were collected from
+  3-31 March 2026 and the final sample was rechecked from 6-23 July 2026.
+keywords:
+  - UK attraction prices
+  - UK tourism
+  - visitor attractions
+  - attraction ticket prices
+  - travel statistics
+license: CC-BY-4.0
